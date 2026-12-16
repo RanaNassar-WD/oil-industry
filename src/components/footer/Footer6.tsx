@@ -183,7 +183,7 @@ const Footer6 = () => {
                                                 </div>
                                                 <div className="content">
                                                     <span>CALL ANY TIME</span>
-                                                    <h6><a href="tel:29658718617">2-965-871-8617</a></h6>
+                                                    <h6><Link href="/#scroll-contact-section">Contact us</Link></h6>
                                                 </div>
                                             </div>
                                             <svg className="arrow" width={8} height={29} viewBox="0 0 8 29" xmlns="http://www.w3.org/2000/svg">
