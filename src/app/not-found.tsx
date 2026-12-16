@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import React from 'react'
 
 const notfound = () => {
@@ -28,8 +29,8 @@ const notfound = () => {
           </div>
         </div>
       </div>
-      <img src="assets/img/innerpages/breadcrumb-section-vector.svg" alt="" className="vector" />
-      <img src="assets/img/innerpages/breadcrumb-section-vector2.svg" alt="" className="vector2" />
+      <Image src="/assets/img/innerpages/breadcrumb-section-vector.svg" alt="" width={93} height={113} className="vector" />
+      <Image src="/assets/img/innerpages/breadcrumb-section-vector2.svg" alt="" width={346} height={505} className="vector2" />
     </div>
   </div>
   {/* Breadcrumb Section End*/}
@@ -38,7 +39,7 @@ const notfound = () => {
       <div className="row justify-content-center">
         <div className="col-xl-8 col-lg-10">
           <div className="error-content text-center">
-            <img src="assets/img/innerpages/error-img.png" alt="" />
+            <Image src="/assets/img/innerpages/error-img.png" alt="" width={712} height={264} />
             <h2>Sorry! Page Not Found.</h2>
             <p>The page you are looking for was moved, removed, renamed or never existed. we are open for this constructions &amp; architecture.</p>
             <Link className="primary-btn1" href="/">

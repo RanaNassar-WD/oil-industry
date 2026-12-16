@@ -10,7 +10,8 @@ export default function useInViewCounter(
   const [hasStarted, setHasStarted] = useState(false);
 
   useEffect(() => {
-    if (!ref.current) return;
+    const target = ref.current;
+    if (!target) return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -21,10 +22,10 @@ export default function useInViewCounter(
       { threshold: 0.6 }
     );
 
-    observer.observe(ref.current);
+    observer.observe(target);
 
     return () => {
-      if (ref.current) observer.unobserve(ref.current);
+      observer.unobserve(target);
     };
   }, [ref, hasStarted]);
 

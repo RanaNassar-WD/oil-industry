@@ -80,7 +80,6 @@ const Header6: React.FC = () => {
 
   const toggleMenu = (menu: string) => dispatch({ type: "TOGGLE_MENU", menu });
   const toggleRightSidebar = () => dispatch({ type: "TOGGLE_RIGHTSIDEBAR" });
-  const toggleSubMenu = (subMenu: string) => dispatch({ type: "TOGGLE_SUB_MENU", subMenu });
   const toggleSidebar = () => {
     dispatch({ type: "TOGGLE_MENU", menu: "" });
     dispatch({ type: "TOGGLE_SUB_MENU", subMenu: "" });
@@ -89,12 +88,6 @@ const Header6: React.FC = () => {
 
   const homePaths = ["/", "/industry", "/oil-gas", "/metal-industry", "/textile", "/engineering"];
   const isHomeActive = homePaths.some((path) => (path === "/" ? pathname === "/" : pathname.startsWith(path)));
-
-  const serviceRoutesPath = ["/service", "/service/style2", "/service/style3", "/service/style4", "/service/details"];
-  const isServiceActive = serviceRoutesPath.some((path) => pathname.startsWith(path));
-
-  const projectPaths = ["/project", "project/metro", "/project/horizontal", "/project/infoflow", "/project/text-down", "/project/single-slider", "/project/details"];
-  const isProjectPathActive = projectPaths.some((path) => pathname.startsWith(path));
 
  
     return (
